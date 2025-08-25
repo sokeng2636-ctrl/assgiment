@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.card {
+  background: #fff;
+  width: 320px;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  
+}
+
+
+.card h2 {
+  margin: 10px 0 5px;
+  font-size: 22px;
+  color: #333;
+}
+
+/* Short bio */
+.card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Stats section */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+.stats div {
+  text-align: center;
+}
+.stats h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #000000;
+}
+.stats p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  color: #555;
+}
+
+/* Button */
+.btn {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Hover effect for button */
+.btn:hover {
+  background: #044c9a;
+}
